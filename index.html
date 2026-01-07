@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copilot-Style Workspace</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">◎</div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active">
+          <span class="nav-dot">R</span>
+          Researcher
+        </button>
+        <button class="nav-item">
+          <span class="nav-dot">A</span>
+          Analyst
+        </button>
+        <button class="nav-item">
+          <span class="nav-dot">M</span>
+          MoC Assistant
+        </button>
+        <button class="nav-item">
+          <span class="nav-dot">G</span>
+          GENIE Chatbot (Beta)
+        </button>
+        <button class="nav-item">
+          <span class="nav-dot">+</span>
+          New agent
+        </button>
+        <button class="nav-item">
+          <span class="nav-dot">•••</span>
+          All agents
+        </button>
+      </nav>
+      <div class="sidebar-section">
+        <h4>Notebooks</h4>
+        <button class="nav-item">
+          <span class="nav-dot">✎</span>
+          New notebook
+        </button>
+      </div>
+      <div class="sidebar-section">
+        <div class="section-head">
+          <h4>Chats</h4>
+          <span class="search">🔍</span>
+        </div>
+        <button class="nav-item selected">Preparing TOR Aligned with PI S...</button>
+        <button class="nav-item">แปลงข้อมูลรูปภาพเป็นข้อความคัดล...</button>
+        <button class="nav-item">การประเมินความเสี่ยง PEAFR สำหรับ...</button>
+        <button class="nav-item">การประเมินความเสี่ยงกังหันแก๊ส SIE...</button>
+      </div>
+      <div class="sidebar-footer">
+        <div class="app-link">Apps</div>
+        <div class="profile">
+          <span class="avatar">W</span>
+          Watchara Phantho...
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div class="breadcrumb">
+          <span class="crumb">Preparing TOR Aligned with PI System Replacement Requirements</span>
+          <span class="pill-group">
+            <button class="pill">Work</button>
+            <button class="pill active">Web</button>
+          </span>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn">👥</button>
+          <button class="icon-btn">Auto ▾</button>
+          <button class="icon-btn primary">✎</button>
+        </div>
+      </header>
+
+      <section class="workspace">
+        <div class="assistant-header">
+          <span class="assistant-icon">ϟ</span>
+          <h2>Copilot</h2>
+        </div>
+
+        <div class="status-card">
+          <div class="card-title">Get a quick answer</div>
+          <div class="card-row">
+            <span class="status-dot success"></span>
+            <span>Searching</span>
+            <span class="chev">›</span>
+          </div>
+        </div>
+
+        <div class="status-card">
+          <div class="card-title">Reasoning...</div>
+          <div class="card-list">
+            <div class="card-row">
+              <span class="status-dot success"></span>
+              <span>Considering document generation</span>
+              <span class="chev">›</span>
+            </div>
+            <div class="card-row">
+              <span class="status-dot success"></span>
+              <span>Filling sections and generating document</span>
+              <span class="chev">›</span>
+            </div>
+            <div class="card-row">
+              <span class="status-dot success"></span>
+              <span>Building the structured document</span>
+              <span class="chev">›</span>
+            </div>
+            <div class="card-row">
+              <span class="status-dot accent"></span>
+              <span>Structuring the document content</span>
+              <span class="chev">›</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <input type="text" placeholder="Message Copilot" />
+          <div class="prompt-actions">
+            <button class="icon-btn">+</button>
+            <button class="icon-btn">🎙</button>
+            <button class="send-btn">➜</button>
+          </div>
+        </div>
+        <div class="footer-note">AI-generated content may be incorrect</div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
